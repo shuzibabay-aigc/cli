@@ -1,15 +1,15 @@
 ---
-title: CLIProxyAPI Free
+title: CLI API Gateway
 emoji: 🔌
 colorFrom: blue
 colorTo: purple
 sdk: docker
 pinned: false
 license: mit
-short_description: CLIProxyAPI 免费部署模板
+short_description: CLI API Gateway 部署模板
 ---
 
-# CLIProxyAPI Free - 免费部署指南
+# CLI API Gateway - 免费部署指南
 
 在 Hugging Face Spaces 上免费部署 CLIProxyAPI，无需数据库，通过 Web 管理面板配置凭证。
 
@@ -29,7 +29,7 @@ short_description: CLIProxyAPI 免费部署模板
 
 ## 第一步：创建 GitHub 仓库
 
-1. 在 GitHub 创建新仓库（如 `cliproxy-hf`）
+1. 在 GitHub 创建新仓库（如 `cli`）
 2. 将本项目的所有文件推送到仓库
 
 ```bash
@@ -37,7 +37,7 @@ git init
 git add .
 git commit -m "Initial commit: CLIProxyAPI HF deployment"
 git branch -M main
-git remote add origin https://github.com/你的用户名/cliproxy-hf.git
+git remote add origin https://github.com/你的用户名/cli.git
 git push -u origin main
 ```
 
@@ -60,7 +60,7 @@ git push -u origin main
 1. Space 创建后，进入 **Settings** 标签
 2. 找到 **Files** 区域
 3. 点击 **Link your GitHub repository**
-4. 选择你的 `cliproxy-hf` 仓库
+4. 选择你的 `cli` 仓库
 5. 保存后，HF 会自动拉取代码并构建
 
 ---
