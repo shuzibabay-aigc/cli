@@ -1,0 +1,16 @@
+name: Hugging Face Keep-Alive
+
+on:
+  schedule:
+    # 每天 UTC 3:00 执行（北京时间 11:00）
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+jobs:
+  keep-alive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Keep-Alive Ping
+        run: |
+          curl -s -o /dev/null -w "%{http_code}" "${{ vars.HF_SPACE_URL }}" || true
+          echo "Keep-alive ping sent to ${{ vars.HF_SPACE_URL }}"

@@ -1,0 +1,74 @@
+# CLIProxyAPI 配置文件
+# 详细配置参考: https://help.router-for.me/cn/
+
+# 服务器配置
+host: ""
+port: 7860
+
+# TLS 设置（HF Space 使用 HTTPS 代理，不需要启用）
+tls:
+  enable: false
+  cert: ""
+  key: ""
+
+# 管理面板设置
+remote-management:
+  # 允许远程访问管理面板
+  allow-remote: true
+  
+  # 管理密码（部署时通过环境变量 MANAGEMENT_SECRET_KEY 设置）
+  # 这里留空，由环境变量注入
+  secret-key: ""
+  
+  # 启用控制面板
+  disable-control-panel: false
+  
+  # 管理面板资源地址
+  panel-github-repository: "https://github.com/router-for-me/Cli-Proxy-API-Management-Center"
+
+# 认证目录
+auth-dir: "/root/.cli-proxy-api"
+
+# API 密钥（客户端访问时使用）
+# 部署后可在管理面板中修改
+api-keys:
+  - "sk-cliproxy-your-api-key-here"
+
+# 调试模式
+debug: false
+
+# 商业模式（减少内存开销）
+commercial-mode: false
+
+# 日志设置
+logging-to-file: false
+logs-max-total-size-mb: 100
+error-logs-max-files: 10
+
+# 使用统计
+usage-statistics-enabled: true
+
+# 代理设置（如需要可通过环境变量配置）
+proxy-url: ""
+
+# 模型前缀强制
+force-model-prefix: false
+
+# 请求重试
+request-retry: 3
+max-retry-interval: 30
+
+# 配额超限行为
+quota-exceeded:
+  switch-project: true
+  switch-preview-model: true
+
+# 路由策略
+routing:
+  strategy: "round-robin"
+
+# WebSocket 认证
+ws-auth: false
+
+# 非流式响应保活
+nonstream-keepalive-interval: 0

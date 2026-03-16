@@ -1,0 +1,21 @@
+# 环境变量
+.env
+
+# 操作系统文件
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+*.log
+logs/
+
+# 凭证目录（敏感信息，不应提交）
+auths/
+
+# 本地配置覆盖
+config.local.yaml
